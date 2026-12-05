@@ -1,18 +1,7 @@
 {
-  "last_updated": "2026-12-04T20:14:23Z",
+  "last_updated": "2026-12-05T02:46:27Z",
   "total_auctions": 107,
   "auctions": [
-    {
-      "auction_date": "Auctions on December 04, 2026",
-      "property_address": "101 E WALNUT ST  HEBRON MD 21830",
-      "auction_time": "2:45 PM",
-      "auction_location": "101 NORTH DIVISION STREET, SALISBURY, MARYLAND 21801",
-      "bid_deposit": "$23.K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154428"
-    },
     {
       "auction_date": "Auctions on December 7th",
       "property_address": "3326 Sykesville Road  Westminster MD 21157",
@@ -1134,6 +1123,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154281"
+    },
+    {
+      "auction_date": "Auctions on December 23rd",
+      "property_address": "1403 HARFORD SQUARE DRIVE  EDGEWOOD MD 21040",
+      "auction_time": "11:00 AM",
+      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
+      "bid_deposit": "$15K",
+      "principal_balance": "",
+      "substitute_trustee": "Jason A. Pardo",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154672"
     },
     {
       "auction_date": "Auctions on January 5th",
