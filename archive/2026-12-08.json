@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T01:06:38Z",
-  "total_auctions": 90,
+  "last_updated": "2026-12-08T22:57:45Z",
+  "total_auctions": 87,
   "auctions": [
     {
       "auction_date": "Auctions on December 08, 2026",
@@ -67,17 +67,6 @@
       "substitute_trustee": "William M. Savage, et al.",
       "trustee_phone": "(410) 769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154405"
-    },
-    {
-      "auction_date": "Auctions on December 08, 2026",
-      "property_address": "948 DEEP CREEK AVENUE  ARNOLD MD 21012",
-      "auction_time": "4:00 PM",
-      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
-      "bid_deposit": "10%",
-      "principal_balance": "$404,800.00",
-      "substitute_trustee": "William M. Savage, et al.",
-      "trustee_phone": "(410) 769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154471"
     },
     {
       "auction_date": "Auctions on December 9th",
@@ -221,17 +210,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154299"
-    },
-    {
-      "auction_date": "Auctions on December 9th",
-      "property_address": "18139 MAZE LANE  KNOXVILLE MD 21758",
-      "auction_time": "3:00 PM",
-      "auction_location": "95 W. WASHINGTON STREET, HAGERSTOWN, MD 21740",
-      "bid_deposit": "$30K",
-      "principal_balance": "",
-      "substitute_trustee": "Cambpell Davison",
-      "trustee_phone": "703-525-4000",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154381"
     },
     {
       "auction_date": "Auctions on December 10th",
@@ -386,17 +364,6 @@
       "substitute_trustee": "Erin M. August",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154518"
-    },
-    {
-      "auction_date": "Auctions on December 10th",
-      "property_address": "200 POND STREET  SALISBURY MD 21804",
-      "auction_time": "1:15 PM",
-      "auction_location": "101 NORTH DIVISION STREET, SALISBURY, MARYLAND 21801",
-      "bid_deposit": "$14.0K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154324"
     },
     {
       "auction_date": "Auctions on December 10th",
@@ -906,17 +873,6 @@
     },
     {
       "auction_date": "Auctions on December 16th",
-      "property_address": "659 Green Street  Havre De Grace, MD 21078",
-      "auction_time": "2:30 PM",
-      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
-      "bid_deposit": "$20K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154278"
-    },
-    {
-      "auction_date": "Auctions on December 16th",
       "property_address": "110 Saint Louis Drive  Elkton MD 21921",
       "auction_time": "4:15 PM",
       "auction_location": "129 E. MAIN ST, ELKTON, MD 21921",
@@ -958,6 +914,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154479"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "12214 Fallen Timbers Circle  Hagerstown MD 21740",
+      "auction_time": "11:30 AM",
+      "auction_location": "95 W. WASHINGTON STREET, HAGERSTOWN, MD 21740",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154725"
     },
     {
       "auction_date": "Auctions on January 20th",
