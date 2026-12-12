@@ -1,40 +1,7 @@
 {
-  "last_updated": "2026-12-11T05:07:31Z",
-  "total_auctions": 43,
+  "last_updated": "2026-12-12T04:57:49Z",
+  "total_auctions": 39,
   "auctions": [
-    {
-      "auction_date": "Auctions on December 11, 2026",
-      "property_address": "26784 BILBROUGH ROAD  GOLDSBORO MD 21636",
-      "auction_time": "2:30 PM",
-      "auction_location": "109 MARKET ST, DENTON, MD 21629",
-      "bid_deposit": "$26.5K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154453"
-    },
-    {
-      "auction_date": "Auctions on December 11, 2026",
-      "property_address": "1919 PINE WAY  SALISBURY MD 21804",
-      "auction_time": "2:30 PM",
-      "auction_location": "101 NORTH DIVISION STREET, SALISBURY, MARYLAND 21801",
-      "bid_deposit": "10%",
-      "principal_balance": "$52,006.05",
-      "substitute_trustee": "William M. Savage, et al.",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154506"
-    },
-    {
-      "auction_date": "Auctions on December 11, 2026",
-      "property_address": "9326 DEAL ISLAND ROAD  DEAL ISLAND MD 21821",
-      "auction_time": "5:00 PM",
-      "auction_location": "30512 PRINCE WILLIAM ST, PRINCESS ANNE, MD 21853",
-      "bid_deposit": "10%",
-      "principal_balance": "$126,500.00",
-      "substitute_trustee": "William M. Savage, et al.",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154404"
-    },
     {
       "auction_date": "Auctions on December 14th",
       "property_address": "9900 New Pointe Dr  Largo MD 20774",
@@ -224,17 +191,6 @@
     },
     {
       "auction_date": "Auctions on December 16th",
-      "property_address": "439 N Lakewood Ave  Baltimore MD 21224",
-      "auction_time": "10:15 AM",
-      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
-      "bid_deposit": "$12K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154526"
-    },
-    {
-      "auction_date": "Auctions on December 16th",
       "property_address": "5638 Midwood Ave  Baltimore MD 21212",
       "auction_time": "10:15 AM",
       "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
@@ -377,17 +333,6 @@
       "detail_url": "https://app.hwestauctions.com/details.php?id=154750"
     },
     {
-      "auction_date": "Auctions on December 23rd",
-      "property_address": "1403 HARFORD SQUARE DRIVE  EDGEWOOD MD 21040",
-      "auction_time": "11:00 AM",
-      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
-      "bid_deposit": "$15K",
-      "principal_balance": "",
-      "substitute_trustee": "Jason A. Pardo",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154672"
-    },
-    {
       "auction_date": "Auctions on January 5th",
       "property_address": "4736 AMBERLEY AVENUE  BALTIMORE MD 21229",
       "auction_time": "11:30 AM",
@@ -397,6 +342,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154479"
+    },
+    {
+      "auction_date": "Auctions on January 6th",
+      "property_address": "1403 HARFORD SQUARE DRIVE  EDGEWOOD MD 21040",
+      "auction_time": "11:00 AM",
+      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
+      "bid_deposit": "$15K",
+      "principal_balance": "",
+      "substitute_trustee": "Jason A. Pardo",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154672"
     },
     {
       "auction_date": "Auctions on January 19th",
