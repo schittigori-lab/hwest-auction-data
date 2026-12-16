@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T05:29:27Z",
-  "total_auctions": 29,
+  "last_updated": "2026-12-16T20:41:31Z",
+  "total_auctions": 27,
   "auctions": [
     {
       "auction_date": "Auctions on December 16, 2026",
@@ -59,17 +59,6 @@
     },
     {
       "auction_date": "Auctions on December 16, 2026",
-      "property_address": "5633 Leiden Road  Baltimore MD 21206",
-      "auction_time": "11:45 AM",
-      "auction_location": "401 BOSLEY AVE (MAIN ENTRANCE FACING PATRIOT PLAZA), TOWSON, MD 21204",
-      "bid_deposit": "$20K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154341"
-    },
-    {
-      "auction_date": "Auctions on December 16, 2026",
       "property_address": "10 Red Bud Ct  Essex MD 21221",
       "auction_time": "11:45 AM",
       "auction_location": "401 BOSLEY AVE (MAIN ENTRANCE FACING PATRIOT PLAZA), TOWSON, MD 21204",
@@ -89,17 +78,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154523"
-    },
-    {
-      "auction_date": "Auctions on December 16, 2026",
-      "property_address": "1612 N Forest Park Ave  Baltimore MD 21207",
-      "auction_time": "11:45 AM",
-      "auction_location": "401 BOSLEY AVE (MAIN ENTRANCE FACING PATRIOT PLAZA), TOWSON, MD 21204",
-      "bid_deposit": "$11.5K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154588"
     },
     {
       "auction_date": "Auctions on December 16, 2026",
