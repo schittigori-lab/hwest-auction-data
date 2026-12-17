@@ -1,18 +1,7 @@
 {
-  "last_updated": "2026-12-17T01:41:22Z",
+  "last_updated": "2026-12-17T17:31:38Z",
   "total_auctions": 30,
   "auctions": [
-    {
-      "auction_date": "Auctions on December 17, 2026",
-      "property_address": "2228 40TH STREET NW UNIT 2, 3, & 4  WASHINGTON DC 20007",
-      "auction_time": "11:00 AM",
-      "auction_location": "5335 WISCONSIN AVENUE-NW, STE 440, WASHINGTON, DC 20015",
-      "bid_deposit": "$57K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "301.230.5257",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154589"
-    },
     {
       "auction_date": "Auctions on December 22nd",
       "property_address": "3501 JAY STREET NE  WASHINGTON DC 20019",
@@ -331,6 +320,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154715"
+    },
+    {
+      "auction_date": "Auctions on February 3rd",
+      "property_address": "3612 Osborne Court  Waldorf MD 20602",
+      "auction_time": "12:30pm",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "$30K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154861"
     }
   ]
 }
