@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T21:30:48Z",
-  "total_auctions": 52,
+  "last_updated": "2026-12-21T20:42:15Z",
+  "total_auctions": 60,
   "auctions": [
     {
       "auction_date": "Auctions on December 22nd",
@@ -377,6 +377,17 @@
       "detail_url": "https://app.hwestauctions.com/details.php?id=154539"
     },
     {
+      "auction_date": "Auctions on January 5th",
+      "property_address": "335 PURPLE PLACE  EDGEWOOD MD 21040",
+      "auction_time": "3:00 PM",
+      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
+      "bid_deposit": "$36.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154382"
+    },
+    {
       "auction_date": "Auctions on January 6th",
       "property_address": "5309 CORONET COURT  FREDERICK MD 21703",
       "auction_time": "9:30 AM",
@@ -400,6 +411,17 @@
     },
     {
       "auction_date": "Auctions on January 6th",
+      "property_address": "26863 Dogwood Lane  Mechanicsville MD 20659",
+      "auction_time": "11:30 AM",
+      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
+      "bid_deposit": "$25K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154603"
+    },
+    {
+      "auction_date": "Auctions on January 6th",
       "property_address": "2113 QUEENSGUARD ROAD  SILVER SPRING MD 20906",
       "auction_time": "1:00 PM",
       "auction_location": "50 MARYLAND AVENUE, ROCKVILLE, MD 20850",
@@ -411,6 +433,28 @@
     },
     {
       "auction_date": "Auctions on January 6th",
+      "property_address": "1621 Castleton Rd  Darlington MD 21034",
+      "auction_time": "1:30 PM",
+      "auction_location": "20 W COURTLAND ST, BEL AIR, MD 21014",
+      "bid_deposit": "$31.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154663"
+    },
+    {
+      "auction_date": "Auctions on January 6th",
+      "property_address": "27 May Street  North East MD 21901",
+      "auction_time": "2:30 PM",
+      "auction_location": "129 E. MAIN ST, ELKTON, MD 21921",
+      "bid_deposit": "$14K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154461"
+    },
+    {
+      "auction_date": "Auctions on January 6th",
       "property_address": "14211 SPARROW LANE SW  CUMBERLAND MD 21502",
       "auction_time": "4:00 PM",
       "auction_location": "30 WASHINGTON ST, CUMBERLAND, MD 21502",
@@ -419,6 +463,50 @@
       "substitute_trustee": "William M. Savage, et al.",
       "trustee_phone": "(410) 769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154541"
+    },
+    {
+      "auction_date": "Auctions on January 7th",
+      "property_address": "3950 Dalrymple Road  Chesapeake Beach MD 20732",
+      "auction_time": "10:00 AM",
+      "auction_location": "175 MAIN ST, PRINCE FREDERICK, MD 20678",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154596"
+    },
+    {
+      "auction_date": "Auctions on January 7th",
+      "property_address": "3493 N Cassell Blvd  Prince Frederick MD 20678",
+      "auction_time": "10:00 AM",
+      "auction_location": "175 MAIN ST, PRINCE FREDERICK, MD 20678",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154609"
+    },
+    {
+      "auction_date": "Auctions on January 7th",
+      "property_address": "47138 Green Leaf Court  Lexington Park MD 20653",
+      "auction_time": "11:30 AM",
+      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154368"
+    },
+    {
+      "auction_date": "Auctions on January 7th",
+      "property_address": "45813 N Springsteen Court  California MD 20619",
+      "auction_time": "11:30 AM",
+      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154565"
     },
     {
       "auction_date": "Auctions on January 12th",
