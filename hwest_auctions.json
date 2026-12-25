@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T23:21:56Z",
-  "total_auctions": 130,
+  "last_updated": "2026-12-25T18:15:19Z",
+  "total_auctions": 153,
   "auctions": [
     {
       "auction_date": "Auctions on January 4th",
@@ -1225,6 +1225,28 @@
     },
     {
       "auction_date": "Auctions on January 11th",
+      "property_address": "1108 Adeline Way  Capitol Heights MD 20743",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$21K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154678"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "522 W Potomac St  Brunswick MD 21716",
+      "auction_time": "10:00 AM",
+      "auction_location": "100 W. PATRICK ST, FREDERICK, MD 21701",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154727"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
       "property_address": "2802 Berrywood Ln  Springdale MD 20774",
       "auction_time": "10:00 AM",
       "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
@@ -1233,6 +1255,182 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154729"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "104 Broadview Boulevard S  Glen Burnie MD 21061",
+      "auction_time": "10:00 AM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154484"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "7001 Rose Quartz Terrace  Capitol Heights MD 20743",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$5.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154524"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "1907 GLADSTONE ST  FREDERICK MD 21702",
+      "auction_time": "10:00 AM",
+      "auction_location": "100 W. PATRICK ST, FREDERICK, MD 21701",
+      "bid_deposit": "$50K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154784"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "17311 Madrillon Way  Accokeek MD 20607",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$30.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154532"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "7008 Wade Ave  Clinton MD 20735",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$49K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154549"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "3909 Oaklawn Rd  Fort Washington MD 20744",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$33.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154551"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "8039 Elton Street  Glen Burnie MD 21060",
+      "auction_time": "10:00 AM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154559"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "1500 Brady Ct  Bowie MD 20721",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$47K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154570"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "7103 Fresno St and adjacent 2,760 SF  Capitol Heights MD 20743",
+      "auction_time": "10:00 AM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$31.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154597"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "16135 Ginger Root Ln  Brandywine MD 20613",
+      "auction_time": "11:30 AM",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "$41.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154666"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "5583 Saddlebrook Court  White Plains MD 20695",
+      "auction_time": "11:30 AM",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "$48.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154322"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "2 KEEPSAKE PL  WALDORF MD 20602",
+      "auction_time": "12:45 PM",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "$22.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154384"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "25054 Lambs Meadow Road  Worton MD 21678",
+      "auction_time": "12:45 PM",
+      "auction_location": "103 N. CROSS ST, CHESTERTOWN, MD 21620",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154488"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "8857 Cumberland Street  Chestertown MD 21620",
+      "auction_time": "12:45 PM",
+      "auction_location": "103 N. CROSS ST, CHESTERTOWN, MD 21620",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154610"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "504 WINSLOW RD  OXON HILL MD 20745",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$8.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154635"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "10111 AUTUMN RIDGE CT  BOWIE MD 20721",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$60.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154432"
     },
     {
       "auction_date": "Auctions on January 11th",
@@ -1247,6 +1445,50 @@
     },
     {
       "auction_date": "Auctions on January 11th",
+      "property_address": "907 LOGWOOD RD  CAPITOL HEIGHTS MD 20743",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$25.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154487"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "12616 KILBOURNE LN  BOWIE MD 20715",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "$29.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154489"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "1150 CRANSTON CT  CROFTON MD 21114",
+      "auction_time": "4:00 PM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$28.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154634"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "8000 W END DRIVE  ORCHARD BEACH MD 21226",
+      "auction_time": "4:00 PM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$12.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154430"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
       "property_address": "954 PRINCETON TERRACE  GLEN BURNIE MD 21060",
       "auction_time": "4:00 PM",
       "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
@@ -1255,6 +1497,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154686"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "1021 MURDOCH CT UNIT 12F  CROFTON MD 21114",
+      "auction_time": "4:00 PM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$28.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154257"
     },
     {
       "auction_date": "Auctions on January 11th",
