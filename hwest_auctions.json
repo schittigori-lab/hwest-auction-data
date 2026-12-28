@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T23:18:39Z",
+  "last_updated": "2026-12-28T21:56:42Z",
   "total_auctions": 153,
   "auctions": [
     {
@@ -763,17 +763,6 @@
     },
     {
       "auction_date": "Auctions on January 6th",
-      "property_address": "27 May Street  North East MD 21901",
-      "auction_time": "2:30 PM",
-      "auction_location": "129 E. MAIN ST, ELKTON, MD 21921",
-      "bid_deposit": "$14K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154461"
-    },
-    {
-      "auction_date": "Auctions on January 6th",
       "property_address": "14211 SPARROW LANE SW  CUMBERLAND MD 21502",
       "auction_time": "4:00 PM",
       "auction_location": "30 WASHINGTON ST, CUMBERLAND, MD 21502",
@@ -848,17 +837,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154477"
-    },
-    {
-      "auction_date": "Auctions on January 7th",
-      "property_address": "47138 Green Leaf Court  Lexington Park MD 20653",
-      "auction_time": "11:30 AM",
-      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
-      "bid_deposit": "$20K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154368"
     },
     {
       "auction_date": "Auctions on January 7th",
@@ -1409,6 +1387,28 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154610"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "22714 Bayside Way  California MD 20619",
+      "auction_time": "1:00 PM",
+      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
+      "bid_deposit": "$36K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154534"
+    },
+    {
+      "auction_date": "Auctions on January 11th",
+      "property_address": "47955 Mary Lynn Dr  Lexington Park MD 20653",
+      "auction_time": "01:00 PM",
+      "auction_location": "41605 COURTHOUSE DRIVE, LEONARDTOWN, MD 20650",
+      "bid_deposit": "$39.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154586"
     },
     {
       "auction_date": "Auctions on January 11th",
