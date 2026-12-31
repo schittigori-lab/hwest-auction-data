@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T19:00:07Z",
-  "total_auctions": 182,
+  "last_updated": "2026-12-31T00:21:40Z",
+  "total_auctions": 191,
   "auctions": [
     {
       "auction_date": "Auctions on January 4th",
@@ -452,17 +452,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154664"
-    },
-    {
-      "auction_date": "Auctions on January 6th",
-      "property_address": "5025 Gwynn Oak Ave  Baltimore MD 21207",
-      "auction_time": "10:15 AM",
-      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
-      "bid_deposit": "$26.5K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154698"
     },
     {
       "auction_date": "Auctions on January 6th",
@@ -1830,6 +1819,17 @@
     },
     {
       "auction_date": "Auctions on January 14th",
+      "property_address": "6922 RELIANCE ROAD  FEDERALSBURG MD 21632",
+      "auction_time": "11:30 AM",
+      "auction_location": "206 HIGH ST. CAMBRIDGE, MD 21613",
+      "bid_deposit": "$21.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154538"
+    },
+    {
+      "auction_date": "Auctions on January 14th",
       "property_address": "3129 MILFORD AVE  BALTIMORE MD 21207",
       "auction_time": "11:45 AM",
       "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
@@ -1838,6 +1838,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154816"
+    },
+    {
+      "auction_date": "Auctions on January 14th",
+      "property_address": "28735 OCEAN GATEWAY  SALISBURY MD 21801",
+      "auction_time": "1:15 PM",
+      "auction_location": "101 NORTH DIVISION STREET, SALISBURY, MARYLAND 21801",
+      "bid_deposit": "$10.5K",
+      "principal_balance": "",
+      "substitute_trustee": "David Williamson",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154685"
     },
     {
       "auction_date": "Auctions on January 14th",
@@ -1862,6 +1873,50 @@
       "detail_url": "https://app.hwestauctions.com/details.php?id=154846"
     },
     {
+      "auction_date": "Auctions on January 14th",
+      "property_address": "10849 SAINT MARTINS ROAD  BERLIN MD 21811",
+      "auction_time": "3:15 PM",
+      "auction_location": "1 W. MARKET STREET, SNOW HILL, MARYLAND 21863",
+      "bid_deposit": "$23.5K",
+      "principal_balance": "",
+      "substitute_trustee": "David Williamson",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154680"
+    },
+    {
+      "auction_date": "Auctions on January 15th",
+      "property_address": "308 THIRD STREET  RIDGELY MD 21660",
+      "auction_time": "10:30 AM",
+      "auction_location": "109 MARKET ST, DENTON, MD 21629",
+      "bid_deposit": "$25.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154658"
+    },
+    {
+      "auction_date": "Auctions on January 15th",
+      "property_address": "4797 OLD TRAPPE ROAD  TRAPPE MD 21673",
+      "auction_time": "1:15 PM",
+      "auction_location": "11 NORTH WASHINGTON STREET, EASTON, MD  21601",
+      "bid_deposit": "$27.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154583"
+    },
+    {
+      "auction_date": "Auctions on January 15th",
+      "property_address": "114 STONEY BAR BLUFF RD  GRASONVILLE MD 21638",
+      "auction_time": "2:30 PM",
+      "auction_location": "200 N. COMMERCE STREET, CENTREVILLE, MD 21617",
+      "bid_deposit": "$29.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154689"
+    },
+    {
       "auction_date": "Auctions on January 19th",
       "property_address": "12214 Fallen Timbers Circle  Hagerstown MD 21740",
       "auction_time": "11:30 AM",
@@ -1874,6 +1929,17 @@
     },
     {
       "auction_date": "Auctions on January 19th",
+      "property_address": "318 WOODSIDE PLACE  WALDORF MD 20601",
+      "auction_time": "12:00 PM",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "10%",
+      "principal_balance": "$319,113.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154778"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
       "property_address": "836 5TH STREET NE  WASHINGTON DC 20002",
       "auction_time": "12:30 PM",
       "auction_location": "5335 WISCONSIN AVENUE-NW, STE 440, WASHINGTON, DC 20015",
@@ -1882,6 +1948,39 @@
       "substitute_trustee": "Gregory N. Britto, et al.",
       "trustee_phone": "(703) 449-5800",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154798"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "12110 CEDARBROOK LANE  LAUREL MD 20708",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "10%",
+      "principal_balance": "$343,169.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154779"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "1909 DUTCH VILLAGE DRIVE UNIT I-234  LANDOVER MD 20785",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "10%",
+      "principal_balance": "$141,500.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154780"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "198 CRESWELL ROAD  BROOKLYN MD 21225",
+      "auction_time": "4:00 PM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "10%",
+      "principal_balance": "$257,325.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154782"
     },
     {
       "auction_date": "Auctions on January 20th",
