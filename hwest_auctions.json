@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T00:21:40Z",
-  "total_auctions": 191,
+  "last_updated": "2026-12-31T19:26:58Z",
+  "total_auctions": 188,
   "auctions": [
     {
       "auction_date": "Auctions on January 4th",
@@ -166,17 +166,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154479"
-    },
-    {
-      "auction_date": "Auctions on January 5th",
-      "property_address": "10227 Silverstone Pl  Ellicott City MD 21042",
-      "auction_time": "11:30 AM",
-      "auction_location": "9250 JUDICIAL WAY, ELLICOTT CITY, MD  21043",
-      "bid_deposit": "$50K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154491"
     },
     {
       "auction_date": "Auctions on January 5th",
@@ -378,17 +367,6 @@
     },
     {
       "auction_date": "Auctions on January 5th",
-      "property_address": "11500 SEQUOIA LANE  BELTSVILLE MD 20705",
-      "auction_time": "2:00 PM",
-      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
-      "bid_deposit": "10%",
-      "principal_balance": "$100,000.00",
-      "substitute_trustee": "William M. Savage, et al.",
-      "trustee_phone": "(410) 769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154777"
-    },
-    {
-      "auction_date": "Auctions on January 5th",
       "property_address": "4314 BEGONIA DRIVE  BOWIE MD 20720",
       "auction_time": "2:00 PM",
       "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
@@ -485,17 +463,6 @@
       "substitute_trustee": "Jason A. Pardo",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154672"
-    },
-    {
-      "auction_date": "Auctions on January 6th",
-      "property_address": "17704 SAINT AGNES WAY  OLNEY MD 20832",
-      "auction_time": "11:30 AM",
-      "auction_location": "50 MARYLAND AVENUE, ROCKVILLE, MD 20850",
-      "bid_deposit": "$70.5K",
-      "principal_balance": "",
-      "substitute_trustee": "David Williamson",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154437"
     },
     {
       "auction_date": "Auctions on January 6th",
