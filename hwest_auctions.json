@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T19:26:58Z",
-  "total_auctions": 188,
+  "last_updated": "2027-01-01T01:10:26Z",
+  "total_auctions": 199,
   "auctions": [
     {
       "auction_date": "Auctions on January 4th",
@@ -144,17 +144,6 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154659"
-    },
-    {
-      "auction_date": "Auctions on January 5th",
-      "property_address": "8555 Murphy Road  Laurel MD 20723",
-      "auction_time": "11:30 AM",
-      "auction_location": "9250 JUDICIAL WAY, ELLICOTT CITY, MD  21043",
-      "bid_deposit": "$50K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154718"
     },
     {
       "auction_date": "Auctions on January 5th",
@@ -408,17 +397,6 @@
       "substitute_trustee": "William M. Savage, et al.",
       "trustee_phone": "(410) 769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154776"
-    },
-    {
-      "auction_date": "Auctions on January 6th",
-      "property_address": "2817 White Ave  Baltimore MD 21214",
-      "auction_time": "10:15 AM",
-      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
-      "bid_deposit": "$28.5K",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "410-769-9797",
-      "detail_url": "https://app.hwestauctions.com/details.php?id=154370"
     },
     {
       "auction_date": "Auctions on January 6th",
@@ -1885,6 +1863,72 @@
     },
     {
       "auction_date": "Auctions on January 19th",
+      "property_address": "4 Williams Court  Glen Burnie MD 21061",
+      "auction_time": "10:00 AM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$12.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "(800) 280-2832",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154728"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "302 Wellham Court  Glen Burnie MD 21061",
+      "auction_time": "10:00 AM",
+      "auction_location": "8 CHURCH CIR, ANNAPOLIS, MD 21401",
+      "bid_deposit": "$20K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154744"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "10071 COLONIAL DR  ELLICOTT CITY MD 21042",
+      "auction_time": "10:00 AM",
+      "auction_location": "9250 JUDICIAL WAY, ELLICOTT CITY, MD  21043",
+      "bid_deposit": "$89.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154581"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "3937 KENYON AVE  BALTIMORE MD 21213",
+      "auction_time": "11:30 AM",
+      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
+      "bid_deposit": "$4.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154641"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "2717 E FEDERAL ST  BALTIMORE MD 21213",
+      "auction_time": "11:30 AM",
+      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
+      "bid_deposit": "$13.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154682"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "2706 LIST AVENUE  BALTIMORE MD 21214",
+      "auction_time": "11:30 AM",
+      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
+      "bid_deposit": "$17K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154687"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
       "property_address": "12214 Fallen Timbers Circle  Hagerstown MD 21740",
       "auction_time": "11:30 AM",
       "auction_location": "95 W. WASHINGTON STREET, HAGERSTOWN, MD 21740",
@@ -1893,6 +1937,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154725"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "3607 HARFORD ROAD  BALTIMORE MD 21218",
+      "auction_time": "11:30 AM",
+      "auction_location": "100 N CALVERT ST, (COURTHOUSE WEST), BALTIMORE, MD 21202",
+      "bid_deposit": "$4.0K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154739"
     },
     {
       "auction_date": "Auctions on January 19th",
@@ -1907,6 +1962,17 @@
     },
     {
       "auction_date": "Auctions on January 19th",
+      "property_address": "5509 SKIPJACK CT  WALDORF MD 20603",
+      "auction_time": "12:15 PM",
+      "auction_location": "200 CHARLES STREET ( IN THE BREEZEWAY BETWEEN CIRCUIT AND DISTRICT COURTS ), LA PLATA, MD 20646",
+      "bid_deposit": "$34.1K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154849"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
       "property_address": "836 5TH STREET NE  WASHINGTON DC 20002",
       "auction_time": "12:30 PM",
       "auction_location": "5335 WISCONSIN AVENUE-NW, STE 440, WASHINGTON, DC 20015",
@@ -1915,6 +1981,28 @@
       "substitute_trustee": "Gregory N. Britto, et al.",
       "trustee_phone": "(703) 449-5800",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154798"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "1116 HALSTEAD RD  PARKVILLE MD 21234",
+      "auction_time": "1:30 PM",
+      "auction_location": "401 BOSLEY AVE (MAIN ENTRANCE FACING PATRIOT PLAZA), TOWSON, MD 21204",
+      "bid_deposit": "$10.5K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154761"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "9334 COPERNICUS DRIVE  LANHAM MD 20706",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "10%",
+      "principal_balance": "$432,000.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154881"
     },
     {
       "auction_date": "Auctions on January 19th",
@@ -1937,6 +2025,28 @@
       "substitute_trustee": "William M. Savage, et al.",
       "trustee_phone": "(410) 769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154780"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "8305 HILLVIEW ROAD  LANDOVER MD 20785",
+      "auction_time": "2:00 PM",
+      "auction_location": "FRONT OF THE DUVAL WING OF THE COURTHOUSE COMPLEX 14735 MAIN ST, UPPER MARLBORO, MD 20772",
+      "bid_deposit": "10%",
+      "principal_balance": "$353,479.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "(410) 769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154797"
+    },
+    {
+      "auction_date": "Auctions on January 19th",
+      "property_address": "16509 HENRY RUSSELL LN  Frostburg MD 21532",
+      "auction_time": "3:30 PM",
+      "auction_location": "30 WASHINGTON ST, CUMBERLAND, MD 21502",
+      "bid_deposit": "$27K",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154645"
     },
     {
       "auction_date": "Auctions on January 19th",
@@ -1970,6 +2080,17 @@
       "substitute_trustee": "",
       "trustee_phone": "410-769-9797",
       "detail_url": "https://app.hwestauctions.com/details.php?id=154693"
+    },
+    {
+      "auction_date": "Auctions on January 20th",
+      "property_address": "18008 SHOWALTER ROAD  MAUGANSVILLE MD 21767",
+      "auction_time": "2:30 PM",
+      "auction_location": "95 W. WASHINGTON STREET, HAGERSTOWN, MD 21740",
+      "bid_deposit": "10%",
+      "principal_balance": "$255,000.00",
+      "substitute_trustee": "William M. Savage, et al.",
+      "trustee_phone": "410-769-9797",
+      "detail_url": "https://app.hwestauctions.com/details.php?id=154771"
     },
     {
       "auction_date": "Auctions on January 25th",
